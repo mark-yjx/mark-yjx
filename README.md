@@ -1,79 +1,21 @@
 # Hi, I'm Mark 👋
 
-🎓 IT Master's student at UNSW  
-🤖 Interested in AI systems, developer tools, and performance engineering  
-🌏 Based in Sydney, Australia
+I'm Jingxia Yang, a master's student in IT at UNSW in Sydney. I build tools for people learning to code, experiment with Chinese NLP, and write about PC performance.
 
----
+## Selected projects
 
-## 🚀 Current Focus
+### [Online Judge for VS Code](https://github.com/mark-yjx/placeholder-platform)
 
-- Contributing to open-source projects
-- Preparing my first open-source contribution and aiming to participate in Google Summer of Code
-- Building an online judge platform for programming practice
-- Studying computer vision
-- Practicing speckit workflow
+Students can open a problem, run sample tests, and submit a Python solution from VS Code. A Docker worker checks the solution against public and hidden tests. Problem authors can manage tests and review submissions in a separate web app. [How the judge works](https://github.com/mark-yjx/placeholder-platform/blob/main/docs/judge-pipeline.md)
 
----
+### [Gaming PC 101 · 玩家的电脑课 101](https://mark-yjx.github.io/gaming-pc-101/)
 
-## 🧰 Tech Stack
+How can a PC with 16 GB of RAM run a 90 GB game? My interactive guide in Chinese starts with what gets loaded into memory, then follows a frame from the CPU to the screen. [Source and illustrations](https://github.com/mark-yjx/gaming-pc-101)
 
-### Languages
-[![Languages](https://skillicons.dev/icons?i=python,c,java,js,sql)](https://skillicons.dev)
+### [Chinese rumor detection](https://github.com/mark-yjx/BertRumorDetection)
 
-### Frameworks & Tools
-[![Tools](https://skillicons.dev/icons?i=pytorch,django,spring,docker,git)](https://skillicons.dev)
+I used PyTorch to explore how BERT classifies Chinese claims from the CHEF dataset. The project includes a BERT baseline and a version with a bidirectional LSTM. [Model code](https://github.com/mark-yjx/BertRumorDetection/blob/master/Bert_main/bert_train_lstm.py)
 
-### Systems
-[![Systems](https://skillicons.dev/icons?i=linux,windows,apple)](https://skillicons.dev)
+## On the side
 
----
-
-## ⚡ Systems & Performance Skills
-
-- Windows system optimization (for 🎮 and benchmarking)
-- CPU and memory overclocking
-- Performance-focused system configuration
-
----
-
-## 📦 Featured Projects
-
-## 📦 Featured Projects
-
-### [Online Judge Platform (WIP)](https://github.com/mark-yjx/placeholder-platform)
-
-A programming practice platform designed for automated code evaluation and algorithm training.
-
-- Built a secure **Docker-based sandbox** for executing untrusted user code
-- Designed an automated **submission → judging → result pipeline**
-- Implemented test case validation and problem management
-- Developed backend services for scalable code evaluation
-
----
-
-### Fake News Detection Platform
-
-An NLP-based system for detecting misinformation using Transformer models.
-
-- Built text classification models using **BERT and RoBERTa**
-- Designed a real-time data pipeline with **Apache Kafka and DynamoDB**
-- Trained and deployed models using **AWS SageMaker**
-- Developed a **Flask REST API** for real-time prediction
-
----
-
-### Intelligent Chatbot Assistant
-
-An AI-powered chatbot integrated into a real-time messaging platform.
-
-- Built conversational workflows using **GPT-based models**
-- Integrated APIs such as **Spotify and Google Calendar**
-- Implemented real-time messaging with **Node.js and Socket.IO**
----
-
-## ☕ Hobbies
-
-- Pour-over coffee brewing
-- Driving and road trips
-- esports
+I like pour-over coffee, road trips, and esports. I also made a little desktop frog that rests its chin on one hand while it thinks and laughs when you hover over it. [Meet Naiwa](https://github.com/mark-yjx/naiwa-pet)
