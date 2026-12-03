@@ -4,9 +4,9 @@ I'm Jingxia Yang, a master's student in IT at UNSW in Sydney. I build software f
 
 ## Selected projects
 
-### [Payment reconciliation](https://github.com/mark-yjx/payment-reconciliation-demo)
+### [EA Tracker](https://github.com/mark-yjx/EATracker)
 
-I built the file comparison and batch review workflows for a team project. Reviewers can match an expected payment to a recorded payment and trace a discrepancy back to both source files. [Follow a five-dollar shortfall](https://github.com/mark-yjx/payment-reconciliation-demo#trace-a-five-dollar-shortfall)
+I built the file comparison and batch review workflows for a team project. Reviewers can match an expected payment to a recorded payment and trace a discrepancy back to both source files. [Follow a five-dollar shortfall](https://github.com/mark-yjx/EATracker#try-a-payment-comparison)
 
 ### [Online Judge for VS Code](https://github.com/mark-yjx/placeholder-platform)
 
