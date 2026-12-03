@@ -1,8 +1,12 @@
 # Hi, I'm Mark 👋
 
-I'm Jingxia Yang, a master's student in IT at UNSW in Sydney. I build tools for people learning to code, experiment with Chinese NLP, and write about PC performance.
+I'm Jingxia Yang, a master's student in IT at UNSW in Sydney. I build software for reconciling payments and for teaching programming. I also experiment with Chinese NLP and write about PC performance.
 
 ## Selected projects
+
+### [Payment reconciliation](https://github.com/mark-yjx/payment-reconciliation-demo)
+
+I built the file comparison and batch review workflows for a team project. Reviewers can match an expected payment to a recorded payment and trace a discrepancy back to both source files. [Follow a five-dollar shortfall](https://github.com/mark-yjx/payment-reconciliation-demo#trace-a-five-dollar-shortfall)
 
 ### [Online Judge for VS Code](https://github.com/mark-yjx/placeholder-platform)
 
