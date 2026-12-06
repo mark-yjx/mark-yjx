@@ -1,6 +1,6 @@
 # Hi, I’m Mark
 
-I recently finished my master’s in IT at UNSW in Sydney. I build software for people who review payroll and people learning Python.
+I recently earned a master’s in information technology from UNSW in Sydney. I build software for people who review payroll and people learning Python.
 
 I’ve reached FACEIT Level 10 in Counter-Strike and Immortal in VALORANT. When I’m not playing, I like watching tournaments, making pour-over coffee, and taking road trips.
 
@@ -24,3 +24,5 @@ I used the Chinese fact-checking dataset CHEF to compare a BERT baseline with a 
 
 - **Does the steak go in before or after you turn on the heat?** I drew four methods side by side, from a cold pan to a reverse sear. [Food Science · 食品科学超图解](https://lecoindemark.github.io/food-science/steak.html).
 - **How does a PC with 16 GB of RAM run a 90 GB game?** Start with what gets loaded from disk, then follow a frame all the way to the screen. [Gaming PC 101 in English](https://mark-yjx.github.io/gaming-pc-101/) · [玩家的电脑课中文版](https://mark-yjx.github.io/gaming-pc-101/zh-cn/).
+
+Next, I’d like to write about PC building and overclocking.
