@@ -1,25 +1,26 @@
-# Hi, I'm Mark 👋
+# Hi, I’m Mark
 
-I'm Jingxia Yang, a master's student in IT at UNSW in Sydney. I build software for reconciling payments and for teaching programming. I also experiment with Chinese NLP and write about PC performance.
+My name is Jingxia Yang. I recently finished my master’s in IT at UNSW in Sydney. I build software for people who review payroll and people learning Python. Away from the keyboard, I like pour-over coffee, road trips, and watching esports.
 
-## Selected projects
+## Software
 
 ### [EA Tracker](https://github.com/mark-yjx/EATracker)
 
-I built the file comparison and batch review workflows for a team project. Reviewers can match an expected payment to a recorded payment and trace a discrepancy back to both source files. [Follow a five-dollar shortfall](https://github.com/mark-yjx/EATracker#try-a-payment-comparison)
+The sample workbook says someone is owed AUD 100. The payroll PDF says they got AUD 95. I built the file comparison and batch review parts of this team project so a reviewer can trace those five dollars back to the rows in both files. [Try the sample comparison](https://github.com/mark-yjx/EATracker#try-a-payment-comparison).
 
-### [Online Judge for VS Code](https://github.com/mark-yjx/placeholder-platform)
+### [Problem Set](https://github.com/mark-yjx/placeholder-platform)
 
-Students can open a problem, run sample tests, and submit a Python solution from VS Code. A Docker worker checks the solution against public and hidden tests. Problem authors can manage tests and review submissions in a separate web app. [How the judge works](https://github.com/mark-yjx/placeholder-platform/blob/main/docs/judge-pipeline.md)
-
-### [Gaming PC 101 · 玩家的电脑课 101](https://mark-yjx.github.io/gaming-pc-101/)
-
-How can a PC with 16 GB of RAM run a 90 GB game? My interactive guide in Chinese starts with what gets loaded into memory, then follows a frame from the CPU to the screen. [Source and illustrations](https://github.com/mark-yjx/gaming-pc-101)
+Pick a Python exercise, run the examples, and submit your answer from VS Code. On the teaching side, you can add test cases and review submissions in a web app. A Docker worker runs each submission against public and hidden tests. [Follow a submission through the judge](https://github.com/mark-yjx/placeholder-platform/blob/main/docs/judge-pipeline.md).
 
 ### [Chinese rumor detection](https://github.com/mark-yjx/BertRumorDetection)
 
-I used PyTorch to explore how BERT classifies Chinese claims from the CHEF dataset. The project includes a BERT baseline and a version with a bidirectional LSTM. [Model code](https://github.com/mark-yjx/BertRumorDetection/blob/master/Bert_main/bert_train_lstm.py)
+I used the Chinese fact-checking dataset CHEF to compare a BERT baseline with a model that adds a bidirectional LSTM. [See the PyTorch model](https://github.com/mark-yjx/BertRumorDetection/blob/master/Bert_main/bert_train_lstm.py).
 
-## On the side
+## Illustrated guides
 
-I like pour-over coffee, road trips, and esports. I also made a little desktop frog that rests its chin on one hand while it thinks and laughs when you hover over it. [Meet Naiwa](https://github.com/mark-yjx/naiwa-pet)
+[Le coin de Mark](https://lecoindemark.github.io/) is my personal site. Two questions have taken up quite a bit of space there.
+
+- **Does the steak go in before or after you turn on the heat?** I drew four methods side by side, from a cold pan to a reverse sear. [Food Science · 食品科学超图解](https://lecoindemark.github.io/food-science/steak.html).
+- **How does a PC with 16 GB of RAM run a 90 GB game?** Start with what gets loaded from disk, then follow a frame all the way to the screen. [Gaming PC 101 in English](https://mark-yjx.github.io/gaming-pc-101/) · [玩家的电脑课中文版](https://mark-yjx.github.io/gaming-pc-101/zh-cn/).
+
+There’s also [Naiwa](https://github.com/mark-yjx/naiwa-pet), a little desktop frog. It rests its chin on one hand until you hover over it. Then it loses its composure.
