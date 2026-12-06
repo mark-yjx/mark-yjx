@@ -2,11 +2,6 @@
 
 I recently earned a master’s in information technology from UNSW in Sydney. I’m into PC building and overclocking. I also play competitive shooters, follow tournaments, and enjoy a good road trip.
 
-<p>
-  <img src="assets/ranks/faceit-level-10.png" alt="Counter-Strike, FACEIT Level 10" width="38" height="38">
-  &nbsp;
-  <img src="assets/ranks/valorant-immortal.png" alt="VALORANT, Immortal" width="38" height="38">
-</p>
 
 ## Software
 
