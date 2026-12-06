@@ -2,12 +2,6 @@
 
 I recently earned a master’s in information technology from UNSW in Sydney. I’m into PC building and overclocking. I also play competitive shooters, follow tournaments, and enjoy a good road trip.
 
-<p>
-  <a href="https://support.faceit.com/hc/en-us/articles/10525200579740-FACEIT-CS2-Elo-and-skill-levels"><img src="https://raw.githubusercontent.com/lecoindemark/lecoindemark.github.io/950f90573ac297c963355db2fca7bc93a3fa76a3/media/faceit-level-10.png" alt="Counter-Strike, FACEIT Level 10" width="38" height="38"></a>
-  &nbsp;
-  <a href="https://playvalorant.com/en-us/news/game-updates/valorant-episode-2-act-i-competitive-changes/"><img src="https://raw.githubusercontent.com/lecoindemark/lecoindemark.github.io/950f90573ac297c963355db2fca7bc93a3fa76a3/media/valorant-immortal.png" alt="VALORANT, Immortal" width="38" height="38"></a>
-</p>
-
 ## Software
 
 ### [EA Tracker](https://github.com/mark-yjx/EATracker)
