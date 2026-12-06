@@ -1,6 +1,6 @@
 # Hi, I’m Mark
 
-My name is Jingxia Yang. I recently finished my master’s in IT at UNSW in Sydney. I build software for people who review payroll and people learning Python. Away from the keyboard, I like pour-over coffee, road trips, and watching esports.
+I recently finished my master’s in IT at UNSW in Sydney. I build software for people who review payroll and people learning Python. Away from the keyboard, I like pour-over coffee, road trips, and watching esports.
 
 ## Software
 
